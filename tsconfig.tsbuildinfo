@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/drawdownsparkchart.tsx","./src/lib/i18n.ts","./src/lib/market.ts","./src/lib/quant.test.ts","./src/lib/quant.ts","./src/lib/types.ts"],"version":"5.9.3"}
